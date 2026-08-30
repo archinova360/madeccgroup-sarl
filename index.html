@@ -15,22 +15,6 @@
      <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7227721489757915"
      crossorigin="anonymous"></script>
      <meta name="google-adsense-account" content="ca-pub-7227721489757915">
-      // Suppress benign Vite dev server WebSocket disconnect warnings caused by platform HMR disablement
-      window.addEventListener('unhandledrejection', function(event) {
-        var reason = String(event.reason && (event.reason.message || event.reason) || '');
-        if (reason.indexOf('WebSocket') !== -1 || reason.indexOf('websocket') !== -1 || reason.indexOf('failed to connect to websocket') !== -1) {
-          event.preventDefault();
-          if (event.stopImmediatePropagation) event.stopImmediatePropagation();
-        }
-      });
-      window.addEventListener('error', function(event) {
-        var msg = String(event.message || (event.error && event.error.message) || '');
-        if (msg.indexOf('WebSocket') !== -1 || msg.indexOf('websocket') !== -1 || msg.indexOf('failed to connect to websocket') !== -1) {
-          event.preventDefault();
-          if (event.stopImmediatePropagation) event.stopImmediatePropagation();
-        }
-      });
-    </script>
   </head>
   <body>
     <div id="root"></div>
